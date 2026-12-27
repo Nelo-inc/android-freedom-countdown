@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2230F5"/>
+      <stop offset="65%" stop-color="#141C8E"/>
+      <stop offset="100%" stop-color="#0B1033"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#5B6BFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#2230F5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="headGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#D4D9FF"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD23F"/>
+      <stop offset="100%" stop-color="#FF9F1C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" rx="224" fill="url(#bgGrad)"/>
+  <rect width="1024" height="1024" rx="224" fill="url(#glow)"/>
+
+  <!-- Subtle countdown ring -->
+  <circle cx="512" cy="512" r="370" fill="none" stroke="rgba(200,205,255,0.22)" stroke-width="18"/>
+  <path d="M 512 142 A 370 370 0 1 1 205 718" fill="none" stroke="url(#ringGrad)" stroke-width="20" stroke-linecap="round"/>
+
+  <!-- Android Robot Head (modern minimalist geometric) -->
+  <g transform="translate(0, 18)">
+    <!-- Antennae -->
+    <line x1="400" y1="365" x2="342" y2="275" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round"/>
+    <line x1="624" y1="365" x2="682" y2="275" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round"/>
+    <circle cx="342" cy="275" r="14" fill="#FFD23F"/>
+    <circle cx="682" cy="275" r="14" fill="#FFD23F"/>
+
+    <!-- Dome / Head -->
+    <path d="M 304 532 A 208 208 0 0 1 720 532 Z" fill="url(#headGrad)"/>
+
+    <!-- Eyes (premium glowing pill/circle in ink + yellow spark) -->
+    <rect x="396" y="424" width="52" height="52" rx="26" fill="#0B1033"/>
+    <rect x="576" y="424" width="52" height="52" rx="26" fill="#0B1033"/>
+    <circle cx="430" cy="442" r="10" fill="#FFD23F"/>
+    <circle cx="610" cy="442" r="10" fill="#FFD23F"/>
+
+    <!-- Lower minimalist body bar -->
+    <rect x="304" y="562" width="416" height="122" rx="44" fill="url(#headGrad)" opacity="0.96"/>
+    <!-- Subtle status bar inside body -->
+    <rect x="412" y="612" width="200" height="22" rx="11" fill="#0B1033" opacity="0.18"/>
+    <rect x="412" y="612" width="128" height="22" rx="11" fill="#2230F5"/>
+  </g>
+</svg>
